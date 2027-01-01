@@ -1,0 +1,9 @@
+/* Seul style ajouté pour la démonstration : site.css est celui du projet, inchangé. */
+.demo { position: fixed; right: 16px; bottom: 16px; z-index: 200; max-width: 340px; padding: 14px 18px; border-radius: 14px; background: #fff; color: #202B33; border: 1px solid #DCE7EC; box-shadow: 0 18px 40px rgba(11, 37, 56, .18); font-size: 14px; line-height: 1.5; }
+.demo p { margin: 0 0 8px; }
+.demo p:last-child { display: flex; justify-content: space-between; align-items: center; margin: 0; }
+.demo a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.demo button { border: 0; background: none; font: inherit; font-weight: 600; color: #14566A; cursor: pointer; padding: 6px; }
+:focus-visible { outline: 3px solid #FF6B4A; outline-offset: 2px; }
+@media (max-width: 900px) { .recherche { order: 9; flex: 1 0 100%; margin: 6px 0 0; } }
+@media (max-width: 540px) { .page { padding: 0 18px; } .recherche-categorie { max-width: 110px; } .demo { left: 12px; right: 12px; bottom: 12px; max-width: none; } }
